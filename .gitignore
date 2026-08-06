@@ -1,0 +1,27 @@
+
+# Common ignores
+node_modules/
+venv/
+env/
+__pycache__/
+*.pyc
+.env
+.DS_Store
+
+# Large files
+*.pth
+*.pt
+*.bin
+*.pkl
+*.h5
+*.weights
+*.mp4
+*.mkv
+*.avi
+*.csv
+*.xlsx
+*.zip
+*.tar
+*.gz
+dataset/
+data/
